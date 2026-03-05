@@ -3,7 +3,7 @@ public class ExampeFromNikiforov {
         MaxNum mn = new MaxNum();
         mn.setOne(77);
         mn.setTwo(14);
-        mn.setThree(5);
+        mn.setThree(100);
         mn.Engine(mn.getOne(), mn.getTwo(), mn.getThree());
     }
 }
